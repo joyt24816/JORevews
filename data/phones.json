@@ -12,7 +12,8 @@
     "network": "4G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://media-ik.croma.com/Croma%20Assets/Communication/Mobiles/Images/319533_0_0IpnwvCo7.png?updatedAt=1770705332377"
+    "image": "https://media-ik.croma.com/Croma%20Assets/Communication/Mobiles/Images/319533_0_0IpnwvCo7.png?updatedAt=1770705332377",
+    "slug": "samsung-galaxy-a07"
   },
   {
     "name": "Samsung Galaxy A16",
@@ -27,7 +28,8 @@
     "network": "4G/5G حسب النسخة",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://dream2000.com/cdn/shop/files/2024-12-02t131056.806_2_14da3c4f-f929-4f69-a75e-c56ca3922fb4.webp?v=1785831269"
+    "image": "https://dream2000.com/cdn/shop/files/2024-12-02t131056.806_2_14da3c4f-f929-4f69-a75e-c56ca3922fb4.webp?v=1785831269",
+    "slug": "samsung-galaxy-a16"
   },
   {
     "name": "Xiaomi Redmi 15C",
@@ -42,7 +44,8 @@
     "network": "4G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://ak-asset.jarir.com/akeneo-prod/asset/0/6/1/5/06151de4f9778b1076e634e185337ec7d7c0dbcd_665828.jpg"
+    "image": "https://ak-asset.jarir.com/akeneo-prod/asset/0/6/1/5/06151de4f9778b1076e634e185337ec7d7c0dbcd_665828.jpg",
+    "slug": "xiaomi-redmi-15c"
   },
   {
     "name": "Infinix Hot 60i",
@@ -57,7 +60,8 @@
     "network": "4G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://api.priceinkenya.com/media/143747/conversions/Infinix-Hot-60i-original.webp"
+    "image": "https://api.priceinkenya.com/media/143747/conversions/Infinix-Hot-60i-original.webp",
+    "slug": "infinix-hot-60i"
   },
   {
     "name": "Samsung Galaxy A17 5G",
@@ -72,7 +76,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://www.mobile.com.bd/uploads/products/69ef139898b54_1777275800.webp"
+    "image": "https://www.mobile.com.bd/uploads/products/69ef139898b54_1777275800.webp",
+    "slug": "samsung-galaxy-a17-5g"
   },
   {
     "name": "Samsung Galaxy A27 5G",
@@ -87,7 +92,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://media.ldlc.com/r705/ld/products/00/06/35/73/LD0006357329.jpg"
+    "image": "https://media.ldlc.com/r705/ld/products/00/06/35/73/LD0006357329.jpg",
+    "slug": "samsung-galaxy-a27-5g"
   },
   {
     "name": "Infinix Note 60",
@@ -102,7 +108,8 @@
     "network": "حسب النسخة",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://cdn.beebom.com/mobile/infinix-note-60-front-back-2.png"
+    "image": "https://cdn.beebom.com/mobile/infinix-note-60-front-back-2.png",
+    "slug": "infinix-note-60"
   },
   {
     "name": "Xiaomi Redmi Note 15 5G",
@@ -117,7 +124,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://cdn.mafrservices.com/pim-content/UAE/media/product/2277815/1768453800/2277815_main.jpg"
+    "image": "https://cdn.mafrservices.com/pim-content/UAE/media/product/2277815/1768453800/2277815_main.jpg",
+    "slug": "xiaomi-redmi-note-15-5g"
   },
   {
     "name": "Samsung Galaxy A26 5G",
@@ -132,7 +140,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://cdn5.coppel.com/mkp/74625594-1.jpg"
+    "image": "https://cdn5.coppel.com/mkp/74625594-1.jpg",
+    "slug": "samsung-galaxy-a26-5g"
   },
   {
     "name": "HONOR 600 Lite",
@@ -147,7 +156,8 @@
     "network": "حسب النسخة",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://www.mobis.hr/Documents/Products/129495/zeleni_5.png"
+    "image": "https://www.mobis.hr/Documents/Products/129495/zeleni_5.png",
+    "slug": "honor-600-lite"
   },
   {
     "name": "Samsung Galaxy A36 5G",
@@ -162,7 +172,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://drmobilestore.com/Original/639113144287445109.png"
+    "image": "https://drmobilestore.com/Original/639113144287445109.png",
+    "slug": "samsung-galaxy-a36-5g"
   },
   {
     "name": "HONOR X9d",
@@ -177,7 +188,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://www.honor.com/content/dam/honor/ae-en/shop/id/x9dred.png"
+    "image": "https://www.honor.com/content/dam/honor/ae-en/shop/id/x9dred.png",
+    "slug": "honor-x9d"
   },
   {
     "name": "Samsung Galaxy A37 5G",
@@ -192,7 +204,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://i5.walmartimages.ca/asr/73610e9f-8094-4330-a658-b024ec9509e4.d5dd1b3d1f33fd19f0b015192d0460df.jpeg"
+    "image": "https://i5.walmartimages.ca/asr/73610e9f-8094-4330-a658-b024ec9509e4.d5dd1b3d1f33fd19f0b015192d0460df.jpeg",
+    "slug": "samsung-galaxy-a37-5g"
   },
   {
     "name": "Infinix Note 60 Pro",
@@ -207,7 +220,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://cdn.comfy.ua/media/catalog/product/n/o/note_60_pro_x6878_solar_orange_back_.jpg"
+    "image": "https://cdn.comfy.ua/media/catalog/product/n/o/note_60_pro_x6878_solar_orange_back_.jpg",
+    "slug": "infinix-note-60-pro"
   },
   {
     "name": "Xiaomi Redmi Note 15 Pro 5G",
@@ -222,7 +236,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://cdn.cimri.io/image/1000x1000/xiaomi-redmi-note-15-pro-5g-256gb-8gb-ram-titanyum-gri_1027330115.jpg"
+    "image": "https://cdn.cimri.io/image/1000x1000/xiaomi-redmi-note-15-pro-5g-256gb-8gb-ram-titanyum-gri_1027330115.jpg",
+    "slug": "xiaomi-redmi-note-15-pro-5g"
   },
   {
     "name": "Samsung Galaxy A56 5G",
@@ -237,7 +252,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://mobileplanet.ua/uploads/product/2025-3-14/samsung-galaxy-a56-5g-8-256gb-awesome-graphite-sm-3387041.webp"
+    "image": "https://mobileplanet.ua/uploads/product/2025-3-14/samsung-galaxy-a56-5g-8-256gb-awesome-graphite-sm-3387041.webp",
+    "slug": "samsung-galaxy-a56-5g"
   },
   {
     "name": "Realme 15 5G",
@@ -252,7 +268,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://cdn11.bigcommerce.com/s-cjn5s2k99e/images/stencil/1280x1280/products/210/1642/Realme_15_Titanio_BackFront__25289.1776694889.jpg?c=1"
+    "image": "https://cdn11.bigcommerce.com/s-cjn5s2k99e/images/stencil/1280x1280/products/210/1642/Realme_15_Titanio_BackFront__25289.1776694889.jpg?c=1",
+    "slug": "realme-15-5g"
   },
   {
     "name": "POCO X7 Pro",
@@ -267,7 +284,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://i05.appmifile.com/560_item_nl/25/12/2024/95f81d180536ca18b13b7c4c5e1103ab.png?q=85&thumb=1"
+    "image": "https://i05.appmifile.com/560_item_nl/25/12/2024/95f81d180536ca18b13b7c4c5e1103ab.png?q=85&thumb=1",
+    "slug": "poco-x7-pro"
   },
   {
     "name": "HONOR 600",
@@ -282,7 +300,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://thumb.pccomponentes.com/w-530-530/articles/1109/11099154/1618-honor-600-5g-8gb-512gb-657-naranja.jpg"
+    "image": "https://thumb.pccomponentes.com/w-530-530/articles/1109/11099154/1618-honor-600-5g-8gb-512gb-657-naranja.jpg",
+    "slug": "honor-600"
   },
   {
     "name": "Samsung Galaxy A57",
@@ -297,7 +316,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://cdn.mafrservices.com/pim-content/SAU/media/product/764528/1776929404/764528_main.jpg"
+    "image": "https://cdn.mafrservices.com/pim-content/SAU/media/product/764528/1776929404/764528_main.jpg",
+    "slug": "samsung-galaxy-a57"
   },
   {
     "name": "vivo V70",
@@ -312,7 +332,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1771054585212/a546bf1df36eec2669c3320e85be5246.png"
+    "image": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1771054585212/a546bf1df36eec2669c3320e85be5246.png",
+    "slug": "vivo-v70"
   },
   {
     "name": "Samsung Galaxy S26",
@@ -327,7 +348,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://altel.kz/images/eshop/1774379148-Samsung%20S26%20Cobalt%20Violet%20%282%29.png"
+    "image": "https://altel.kz/images/eshop/1774379148-Samsung%20S26%20Cobalt%20Violet%20%282%29.png",
+    "slug": "samsung-galaxy-s26"
   },
   {
     "name": "Apple iPhone 16",
@@ -342,7 +364,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://www.costco.com.tw/medias/sys_master/images/h77/h1c/274498548203550.jpg"
+    "image": "https://www.costco.com.tw/medias/sys_master/images/h77/h1c/274498548203550.jpg",
+    "slug": "apple-iphone-16"
   },
   {
     "name": "Samsung Galaxy S26 Ultra",
@@ -357,7 +380,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://smartkoshk.com/cdn/shop/files/uk-galaxy-s26-ultra-s948-577114-sm-s948bzkgeub-550747263.png?v=1772052040&width=1920"
+    "image": "https://smartkoshk.com/cdn/shop/files/uk-galaxy-s26-ultra-s948-577114-sm-s948bzkgeub-550747263.png?v=1772052040&width=1920",
+    "slug": "samsung-galaxy-s26-ultra"
   },
   {
     "name": "Apple iPhone 17 Pro",
@@ -372,7 +396,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://media.ldlc.com/r1600/ld/products/00/06/27/52/LD0006275203.jpg"
+    "image": "https://media.ldlc.com/r1600/ld/products/00/06/27/52/LD0006275203.jpg",
+    "slug": "apple-iphone-17-pro"
   },
   {
     "name": "Apple iPhone 17 Pro Max",
@@ -387,7 +412,8 @@
     "network": "5G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://image.vandenborre.be/WEB/images/products/superzoom/apple_iphone-17-pmax-512gb-oran_7654170_1.jpg"
+    "image": "https://image.vandenborre.be/WEB/images/products/superzoom/apple_iphone-17-pmax-512gb-oran_7654170_1.jpg",
+    "slug": "apple-iphone-17-pro-max"
   },
   {
     "name": "Apple iPhone 18 Pro Max",
@@ -405,7 +431,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "apple-iphone-18-pro-max"
   },
   {
     "name": "Apple iPhone 18 Pro",
@@ -423,7 +450,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "apple-iphone-18-pro"
   },
   {
     "name": "Apple iPhone 17",
@@ -441,7 +469,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "apple-iphone-17"
   },
   {
     "name": "Apple iPhone 16 Plus",
@@ -459,7 +488,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "apple-iphone-16-plus"
   },
   {
     "name": "Apple iPhone Air",
@@ -477,7 +507,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "apple-iphone-air"
   },
   {
     "name": "Oppo Find X9 Pro",
@@ -495,7 +526,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": "https://img-cdn.heureka.group/v1/171488eb-53d0-534a-b8f2-4647622fe72e.jpg",
-    "specsStatus": "مواصفات أساسية مضافة؛ راجع النسخة الإقليمية قبل الشراء"
+    "specsStatus": "مواصفات أساسية مضافة؛ راجع النسخة الإقليمية قبل الشراء",
+    "slug": "oppo-find-x9-pro"
   },
   {
     "name": "Apple iPhone 17e",
@@ -513,7 +545,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "apple-iphone-17e"
   },
   {
     "name": "Xiaomi 17T Pro",
@@ -531,7 +564,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "xiaomi-17t-pro"
   },
   {
     "name": "Honor 400 Pro",
@@ -549,7 +583,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "مواصفات أساسية مضافة؛ راجع النسخة الإقليمية قبل الشراء"
+    "specsStatus": "مواصفات أساسية مضافة؛ راجع النسخة الإقليمية قبل الشراء",
+    "slug": "honor-400-pro"
   },
   {
     "name": "vivo X300 FE",
@@ -567,7 +602,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": "https://eu-exstatic-vivofs.vivo.com/8Xa6evfY85lu15Pb/1775642304302/57780d02b912fc7f5e40e5963be4ccfe.png",
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "vivo-x300-fe"
   },
   {
     "name": "Samsung Galaxy S25 FE",
@@ -585,7 +621,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "samsung-galaxy-s25-fe"
   },
   {
     "name": "Apple iPhone 16e",
@@ -603,7 +640,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "apple-iphone-16e"
   },
   {
     "name": "Xiaomi Poco X8 Pro",
@@ -621,7 +659,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": "https://vgg.hi-stores.ru/upload/iblock/be2/rj3jijnp6zp7i8r2ha2pcyoplzniqao2.jpg",
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "xiaomi-poco-x8-pro"
   },
   {
     "name": "Samsung Galaxy S26 FE",
@@ -639,7 +678,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "samsung-galaxy-s26-fe"
   },
   {
     "name": "Oppo Reno15",
@@ -657,7 +697,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "oppo-reno15"
   },
   {
     "name": "Xiaomi 17T",
@@ -675,7 +716,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "xiaomi-17t"
   },
   {
     "name": "Oppo Reno16 F",
@@ -693,7 +735,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "oppo-reno16-f"
   },
   {
     "name": "Xiaomi Redmi Note 17 Pro Max",
@@ -711,7 +754,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "xiaomi-redmi-note-17-pro-max"
   },
   {
     "name": "Oppo Reno16",
@@ -729,7 +773,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "oppo-reno16"
   },
   {
     "name": "Huawei nova 13 Pro",
@@ -747,7 +792,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "huawei-nova-13-pro"
   },
   {
     "name": "Oppo Reno15 F",
@@ -765,7 +811,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "oppo-reno15-f"
   },
   {
     "name": "Honor 600 Pro",
@@ -783,7 +830,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": "https://www-file.honor.com/content/dam/honor/my/shop/contentpage/h600/id/id-h600p.png",
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "honor-600-pro"
   },
   {
     "name": "Xiaomi Redmi Note 15 Pro+",
@@ -801,7 +849,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "xiaomi-redmi-note-15-pro"
   },
   {
     "name": "Realme 15 Pro",
@@ -819,7 +868,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "مواصفات أساسية مضافة؛ راجع النسخة الإقليمية قبل الشراء"
+    "specsStatus": "مواصفات أساسية مضافة؛ راجع النسخة الإقليمية قبل الشراء",
+    "slug": "realme-15-pro"
   },
   {
     "name": "Honor 400",
@@ -837,7 +887,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "honor-400"
   },
   {
     "name": "Realme 16 Pro+",
@@ -855,7 +906,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-16-pro"
   },
   {
     "name": "Xiaomi Redmi Note 17 Pro",
@@ -873,7 +925,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "xiaomi-redmi-note-17-pro"
   },
   {
     "name": "Samsung Galaxy A37",
@@ -891,7 +944,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "samsung-galaxy-a37"
   },
   {
     "name": "vivo V70 FE",
@@ -909,7 +963,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "vivo-v70-fe"
   },
   {
     "name": "Oppo Reno12",
@@ -927,7 +982,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "oppo-reno12"
   },
   {
     "name": "Realme 16",
@@ -945,7 +1001,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-16"
   },
   {
     "name": "Samsung Galaxy A36",
@@ -963,7 +1020,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "مواصفات أساسية مضافة؛ راجع النسخة الإقليمية قبل الشراء"
+    "specsStatus": "مواصفات أساسية مضافة؛ راجع النسخة الإقليمية قبل الشراء",
+    "slug": "samsung-galaxy-a36"
   },
   {
     "name": "vivo V60",
@@ -981,7 +1039,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "vivo-v60"
   },
   {
     "name": "Infinix GT 30 Pro",
@@ -999,7 +1058,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "مواصفات أساسية مضافة؛ راجع النسخة الإقليمية قبل الشراء"
+    "specsStatus": "مواصفات أساسية مضافة؛ راجع النسخة الإقليمية قبل الشراء",
+    "slug": "infinix-gt-30-pro"
   },
   {
     "name": "vivo V60 Lite",
@@ -1017,7 +1077,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "vivo-v60-lite"
   },
   {
     "name": "Realme 14 Pro",
@@ -1035,7 +1096,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-14-pro"
   },
   {
     "name": "Samsung Galaxy A35",
@@ -1053,7 +1115,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "samsung-galaxy-a35"
   },
   {
     "name": "Realme 15T",
@@ -1071,7 +1134,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-15t"
   },
   {
     "name": "Realme 14",
@@ -1089,7 +1153,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-14"
   },
   {
     "name": "Tecno Camon 40 Pro",
@@ -1107,7 +1172,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "tecno-camon-40-pro"
   },
   {
     "name": "Infinix Note 50s",
@@ -1125,7 +1191,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "infinix-note-50s"
   },
   {
     "name": "Oppo A6 4G",
@@ -1143,7 +1210,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "oppo-a6-4g"
   },
   {
     "name": "Honor X8d",
@@ -1161,7 +1229,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "honor-x8d"
   },
   {
     "name": "vivo Y500",
@@ -1179,7 +1248,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "vivo-y500"
   },
   {
     "name": "Realme C100 4G",
@@ -1197,7 +1267,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-c100-4g"
   },
   {
     "name": "Oppo A6 Pro",
@@ -1215,7 +1286,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "oppo-a6-pro"
   },
   {
     "name": "Samsung Galaxy M55",
@@ -1233,7 +1305,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "samsung-galaxy-m55"
   },
   {
     "name": "Realme C85 Pro",
@@ -1251,7 +1324,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-c85-pro"
   },
   {
     "name": "Realme C75",
@@ -1269,7 +1343,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-c75"
   },
   {
     "name": "Xiaomi Redmi Note 15 4G",
@@ -1287,7 +1362,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "xiaomi-redmi-note-15-4g"
   },
   {
     "name": "Samsung Galaxy A26",
@@ -1305,7 +1381,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "مواصفات أساسية مضافة؛ راجع النسخة الإقليمية قبل الشراء"
+    "specsStatus": "مواصفات أساسية مضافة؛ راجع النسخة الإقليمية قبل الشراء",
+    "slug": "samsung-galaxy-a26"
   },
   {
     "name": "vivo Y31d",
@@ -1323,7 +1400,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "vivo-y31d"
   },
   {
     "name": "Infinix Note Edge",
@@ -1341,7 +1419,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "infinix-note-edge"
   },
   {
     "name": "Xiaomi Redmi Note 17",
@@ -1359,7 +1438,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "xiaomi-redmi-note-17"
   },
   {
     "name": "Infinix Hot 60 Pro+",
@@ -1377,7 +1457,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "infinix-hot-60-pro"
   },
   {
     "name": "Honor X6c",
@@ -1395,7 +1476,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "honor-x6c"
   },
   {
     "name": "Realme C65",
@@ -1413,7 +1495,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-c65"
   },
   {
     "name": "Honor X7d",
@@ -1431,7 +1514,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "honor-x7d"
   },
   {
     "name": "Realme C85",
@@ -1449,7 +1533,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-c85"
   },
   {
     "name": "Tecno Camon 40",
@@ -1467,7 +1552,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "tecno-camon-40"
   },
   {
     "name": "Realme C100",
@@ -1485,7 +1571,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-c100"
   },
   {
     "name": "Tecno Spark 40 Pro+",
@@ -1503,7 +1590,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "tecno-spark-40-pro"
   },
   {
     "name": "Realme Note 70",
@@ -1521,7 +1609,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-note-70"
   },
   {
     "name": "Samsung Galaxy A17",
@@ -1539,7 +1628,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "samsung-galaxy-a17"
   },
   {
     "name": "vivo Y21",
@@ -1557,7 +1647,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "vivo-y21"
   },
   {
     "name": "Tecno Spark Slim",
@@ -1575,7 +1666,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "tecno-spark-slim"
   },
   {
     "name": "Oppo A6",
@@ -1593,7 +1685,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "oppo-a6"
   },
   {
     "name": "Honor X7e Plus",
@@ -1611,7 +1704,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "honor-x7e-plus"
   },
   {
     "name": "Realme C100x",
@@ -1629,7 +1723,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-c100x"
   },
   {
     "name": "Realme C75x",
@@ -1647,7 +1742,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-c75x"
   },
   {
     "name": "Xiaomi Redmi 17",
@@ -1665,7 +1761,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "xiaomi-redmi-17"
   },
   {
     "name": "Oppo A6t",
@@ -1683,7 +1780,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "oppo-a6t"
   },
   {
     "name": "Realme C71",
@@ -1701,7 +1799,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-c71"
   },
   {
     "name": "vivo Y21d",
@@ -1719,7 +1818,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "vivo-y21d"
   },
   {
     "name": "Honor X6e",
@@ -1737,7 +1837,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "honor-x6e"
   },
   {
     "name": "Xiaomi Redmi 15",
@@ -1755,7 +1856,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "xiaomi-redmi-15"
   },
   {
     "name": "Huawei nova Y74",
@@ -1773,7 +1875,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "huawei-nova-y74"
   },
   {
     "name": "Infinix Hot 60",
@@ -1791,7 +1894,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "infinix-hot-60"
   },
   {
     "name": "Xiaomi Poco C85",
@@ -1809,7 +1913,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "xiaomi-poco-c85"
   },
   {
     "name": "Realme C100i",
@@ -1827,7 +1932,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-c100i"
   },
   {
     "name": "vivo Y11d",
@@ -1845,7 +1951,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "vivo-y11d"
   },
   {
     "name": "Infinix Hot 70",
@@ -1863,7 +1970,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "infinix-hot-70"
   },
   {
     "name": "Tecno Spark 50",
@@ -1881,7 +1989,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "tecno-spark-50"
   },
   {
     "name": "Oppo A6x",
@@ -1899,7 +2008,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "oppo-a6x"
   },
   {
     "name": "Oppo A6x 4G",
@@ -1917,7 +2027,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "oppo-a6x-4g"
   },
   {
     "name": "Samsung Galaxy A08 4G",
@@ -1935,7 +2046,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "samsung-galaxy-a08-4g"
   },
   {
     "name": "vivo Y05",
@@ -1953,7 +2065,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "vivo-y05"
   },
   {
     "name": "Xiaomi Redmi A7 Pro",
@@ -1971,7 +2084,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "xiaomi-redmi-a7-pro"
   },
   {
     "name": "Tecno Spark Go",
@@ -1989,7 +2103,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "tecno-spark-go"
   },
   {
     "name": "vivo Y05e",
@@ -2007,7 +2122,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "vivo-y05e"
   },
   {
     "name": "Realme Note 50",
@@ -2025,7 +2141,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-note-50"
   },
   {
     "name": "Samsung Galaxy A07s",
@@ -2043,7 +2160,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "samsung-galaxy-a07s"
   },
   {
     "name": "Infinix Smart 10",
@@ -2061,7 +2179,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "infinix-smart-10"
   },
   {
     "name": "Honor X5c Plus",
@@ -2079,7 +2198,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "honor-x5c-plus"
   },
   {
     "name": "Honor X5c",
@@ -2097,7 +2217,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "honor-x5c"
   },
   {
     "name": "Realme Note 60x",
@@ -2115,7 +2236,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "realme-note-60x"
   },
   {
     "name": "Honor Play20A",
@@ -2133,7 +2255,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "honor-play20a"
   },
   {
     "name": "Tecno Spark Go 3",
@@ -2151,7 +2274,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "tecno-spark-go-3"
   },
   {
     "name": "Xiaomi Redmi A7",
@@ -2169,7 +2293,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "xiaomi-redmi-a7"
   },
   {
     "name": "Infinix Smart 20",
@@ -2187,7 +2312,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "infinix-smart-20"
   },
   {
     "name": "Xiaomi Redmi A5",
@@ -2205,7 +2331,8 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "xiaomi-redmi-a5"
   },
   {
     "name": "itel A100C",
@@ -2223,6 +2350,7 @@
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
     "image": null,
-    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد"
+    "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
+    "slug": "itel-a100c"
   }
 ]
