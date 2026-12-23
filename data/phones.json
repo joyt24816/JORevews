@@ -42,7 +42,7 @@
     "network": "4G",
     "priceChecked": "2026-12-23",
     "priceSource": "Pricenzo",
-    "image": "https://telset-media-stg.b-cdn.net/comparisons/xiaomi-redmi-15c-4g-vs-infinix-hot-70-vs-realme-c100-4g.webp"
+    "image": "https://ak-asset.jarir.com/akeneo-prod/asset/0/6/1/5/06151de4f9778b1076e634e185337ec7d7c0dbcd_665828.jpg"
   },
   {
     "name": "Infinix Hot 60i",
@@ -142,7 +142,8 @@
     "charging": "غير متاح",
     "network": "حسب النسخة",
     "priceChecked": "2026-12-23",
-    "priceSource": "Pricenzo"
+    "priceSource": "Pricenzo",
+    "image": "https://www.mobis.hr/Documents/Products/129495/zeleni_5.png"
   },
   {
     "name": "Samsung Galaxy A36 5G",
@@ -186,7 +187,8 @@
     "charging": "غير متاح",
     "network": "5G",
     "priceChecked": "2026-12-23",
-    "priceSource": "Pricenzo"
+    "priceSource": "Pricenzo",
+    "image": "https://i5.walmartimages.ca/asr/73610e9f-8094-4330-a658-b024ec9509e4.d5dd1b3d1f33fd19f0b015192d0460df.jpeg"
   },
   {
     "name": "Infinix Note 60 Pro",
@@ -245,7 +247,8 @@
     "charging": "80W (حسب النسخة)",
     "network": "5G",
     "priceChecked": "2026-12-23",
-    "priceSource": "Pricenzo"
+    "priceSource": "Pricenzo",
+    "image": "https://cdn11.bigcommerce.com/s-cjn5s2k99e/images/stencil/1280x1280/products/210/1642/Realme_15_Titanio_BackFront__25289.1776694889.jpg?c=1"
   },
   {
     "name": "POCO X7 Pro",
@@ -274,7 +277,8 @@
     "charging": "غير متاح",
     "network": "5G",
     "priceChecked": "2026-12-23",
-    "priceSource": "Pricenzo"
+    "priceSource": "Pricenzo",
+    "image": "https://thumb.pccomponentes.com/w-530-530/articles/1109/11099154/1618-honor-600-5g-8gb-512gb-657-naranja.jpg"
   },
   {
     "name": "Samsung Galaxy A57",
@@ -288,7 +292,8 @@
     "charging": "غير متاح",
     "network": "5G",
     "priceChecked": "2026-12-23",
-    "priceSource": "Pricenzo"
+    "priceSource": "Pricenzo",
+    "image": "https://cdn.mafrservices.com/pim-content/SAU/media/product/764528/1776929404/764528_main.jpg"
   },
   {
     "name": "vivo V70",
@@ -347,7 +352,8 @@
     "charging": "60W",
     "network": "5G",
     "priceChecked": "2026-12-23",
-    "priceSource": "Pricenzo"
+    "priceSource": "Pricenzo",
+    "image": "https://smartkoshk.com/cdn/shop/files/uk-galaxy-s26-ultra-s948-577114-sm-s948bzkgeub-550747263.png?v=1772052040&width=1920"
   },
   {
     "name": "Apple iPhone 17 Pro",
