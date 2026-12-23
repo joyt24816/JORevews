@@ -661,9 +661,10 @@
     "priceChecked": "2026-12-23",
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
-    "image": null,
+    "image": "https://cdn2.cellphones.com.vn/x/media/catalog/product/s/a/samsung-galaxy-s25-fe-navy-1.jpg",
     "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
-    "slug": "samsung-galaxy-s25-fe"
+    "slug": "samsung-galaxy-s25-fe",
+    "imageSource": "Product image source"
   },
   {
     "name": "Apple iPhone 16e",
@@ -911,12 +912,13 @@
     "priceChecked": "2026-12-23",
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
-    "image": null,
+    "image": "https://www.mobiledokan.com/media/realme-15-pro-silk-purple-official-image_1.webp",
     "specsStatus": "مواصفات من صفحة الشركة الرسمية؛ قد تختلف النسخة أو التكوين حسب السوق.",
     "slug": "realme-15-pro",
     "specSource": "realme Global",
     "specSourceUrl": "https://www.realme.com/global/realme-15-pro-5g/specs",
-    "specChecked": "2026-12-23"
+    "specChecked": "2026-12-23",
+    "imageSource": "Product image source"
   },
   {
     "name": "Honor 400",
@@ -1107,9 +1109,10 @@
     "priceChecked": "2026-12-23",
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
-    "image": null,
+    "image": "https://cdn.media.amplience.net/i/xcite/664554-01?fmt=auto&img404=default&qlt=75&w=2048",
     "specsStatus": "مواصفات أساسية مضافة؛ راجع النسخة الإقليمية قبل الشراء",
-    "slug": "infinix-gt-30-pro"
+    "slug": "infinix-gt-30-pro",
+    "imageSource": "Product image source"
   },
   {
     "name": "vivo V60 Lite",
@@ -1411,9 +1414,10 @@
     "priceChecked": "2026-12-23",
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
-    "image": null,
+    "image": "https://external.webstorage.gr/mmimages/image/95/15/3/84/2098532-XIAOMI-MZB0MOIEU-hero-560x560.jpg",
     "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
-    "slug": "xiaomi-redmi-note-15-4g"
+    "slug": "xiaomi-redmi-note-15-4g",
+    "imageSource": "Product image source"
   },
   {
     "name": "Samsung Galaxy A26",
@@ -1430,9 +1434,10 @@
     "priceChecked": "2026-12-23",
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
-    "image": null,
+    "image": "https://cdn.billowshop.com/b5ee4423-612e-f590/img/Producto/19c46e3b-4c58-d85e-7924-5097fae3bbc2/3-6825cfb962fdc-O.jpg",
     "specsStatus": "مواصفات أساسية مضافة؛ راجع النسخة الإقليمية قبل الشراء",
-    "slug": "samsung-galaxy-a26"
+    "slug": "samsung-galaxy-a26",
+    "imageSource": "Product image source"
   },
   {
     "name": "vivo Y31d",
@@ -1677,9 +1682,10 @@
     "priceChecked": "2026-12-23",
     "priceSource": "Wakteey — Egypt price index",
     "priceSourceUrl": "https://wakteey.com/en/egypt-prices",
-    "image": null,
+    "image": "https://shikostore.com/cdn/shop/files/SamsungGalaxyA17MobilePhone_8GBRAM-256GBROM_-LightBlue_0e6df422-cc62-4f09-b29c-08f915a41393.png?v=1764084857&width=1000",
     "specsStatus": "السعر وسنة الإصدار موثقان؛ المواصفات التفصيلية غير مضافة بعد",
-    "slug": "samsung-galaxy-a17"
+    "slug": "samsung-galaxy-a17",
+    "imageSource": "Product image source"
   },
   {
     "name": "vivo Y21",
