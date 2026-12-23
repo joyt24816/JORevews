@@ -41,7 +41,7 @@ let catalog=[],phone=null,english=false;
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const slug=s=>String(s||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const money=n=>new Intl.NumberFormat(english?"en-EG":"ar-EG",{maximumFractionDigits:0}).format(Number(n)||0)+(english?" EGP":" ج.م");
-const unknown=v=>!v||/غير متاح|غير محدد|غير موثق|يحتاج تحقق/.test(String(v));
+const unknown=v=>!v||/غير متاح|غير محدد|غير موثق|غير مؤكد|يحتاج تحقق/.test(String(v));
 const favKey="jorevews-favs";
 function favs(){try{return JSON.parse(localStorage.getItem(favKey)||"[]")}catch(e){return []}}
 function isFav(){return !!phone&&favs().includes(phone.name)}
