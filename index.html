@@ -132,7 +132,7 @@ $("#searchInput").onkeydown=e=>{if(e.key==="Enter"){const first=$("#searchResult
 
 /* v2 catalogue: every model opens its own shareable detail page */
 function phoneUrl(p){return "phone.html?id="+encodeURIComponent(p.slug||p.name.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,""))}
-function phoneIsUnknown(v){return !v||/غير متاح|غير محدد|غير موثق|يحتاج تحقق/.test(String(v))}
+function phoneIsUnknown(v){return !v||/غير متاح|غير محدد|غير موثق|غير مؤكد|يحتاج تحقق/.test(String(v))}
 function renderPhoneCatalog(q=""){
  const root=$("#phoneCatalogGrid");if(!root)return;
  const term=String(q||"").trim().toLowerCase(),brand=$("#brandFilter")?.value||"all",sort=$("#sortFilter")?.value||"price-asc",budget=$("#priceFilter")?.value||"all";
