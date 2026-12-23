@@ -68,7 +68,7 @@ $('#recommend').onclick=()=>{const b=Number($('#budget').value),u=$('#usage').va
 
 let phoneCatalog=[];
 const money=n=>new Intl.NumberFormat(english?'en-EG':'ar-EG').format(n)+(english?' EGP':' ج.م');
-async function loadPhoneCatalog(){try{const res=await fetch('./data/phones.json?v=20261223b',{cache:'no-store'});if(!res.ok)throw new Error('catalog');phoneCatalog=await res.json();renderCompareSelectors();renderPhoneCatalog();const st=document.getElementById('compareStatus');if(st)st.textContent='تم تحميل '+phoneCatalog.length+' هاتفاً. اختار الهواتف لعرض المقارنة.'}catch(e){const st=document.getElementById('compareStatus');if(st)st.textContent='تعذر تحميل قاعدة البيانات. جرّب إعادة فتح الموقع بعد قليل.';toast('تعذر تحميل قاعدة بيانات الهواتف حالياً')}}
+async function loadPhoneCatalog(){try{const res=await fetch('./data/phones.json?v=20261223c',{cache:'no-store'});if(!res.ok)throw new Error('catalog');phoneCatalog=await res.json();renderCompareSelectors();renderPhoneCatalog();const st=document.getElementById('compareStatus');if(st)st.textContent='تم تحميل '+phoneCatalog.length+' هاتفاً. اختار الهواتف لعرض المقارنة.'}catch(e){const st=document.getElementById('compareStatus');if(st)st.textContent='تعذر تحميل قاعدة البيانات. جرّب إعادة فتح الموقع بعد قليل.';toast('تعذر تحميل قاعدة بيانات الهواتف حالياً')}}
 
 function renderPhoneCatalog(q=''){
  const root=document.getElementById('phoneCatalogGrid');if(!root)return;
