@@ -74,7 +74,14 @@ function renderPhoneCatalog(q=''){
  const root=document.getElementById('phoneCatalogGrid');if(!root)return;
  const list=phoneCatalog.filter(p=>[p.name,p.brand,p.chipset].join(' ').toLowerCase().includes(q.toLowerCase()));
  const count=document.getElementById('catalogCount');if(count)count.textContent=list.length+' من '+phoneCatalog.length+' هاتف';
- root.innerHTML=list.map(p=>{const i=phoneCatalog.indexOf(p);return '<article class="phoneCard"><b>'+p.brand+'</b><h3>'+p.name+'</h3><strong>'+money(p.priceEGP)+'</strong><p>المعالج: '+p.chipset+'</p><p>الشاشة: '+p.display+'</p><p>البطارية: '+p.battery+'</p><button onclick="selectPhoneForCompare('+i+')">أضف للمقارنة</button></article>'}).join('')||'<p>لا توجد نتائج.</p>';
+ const safe=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ root.innerHTML=list.map(p=>{
+  const i=phoneCatalog.indexOf(p),url='phone.html?id='+encodeURIComponent(p.slug||p.name);
+  const photo=p.image
+   ? '<img class="phonePhoto" loading="lazy" decoding="async" src="'+safe(p.image)+'" alt="'+safe(p.name)+'" onerror="this.outerHTML=\'<div class=&quot;phonePhotoFallback&quot;>📱<small>صورة الجهاز غير متاحة حالياً</small></div>\'">'
+   : '<div class="phonePhotoFallback">📱<small>صورة الجهاز غير متاحة حالياً</small></div>';
+  return '<article class="phoneCard phoneCardV2"><div class="phoneCardTop"><span>'+safe(p.releaseYear||'')+'</span><b>'+safe(p.brand)+'</b></div><a class="phoneCardLink" href="'+url+'">'+photo+'<h3>'+safe(p.name)+'</h3><strong class="phonePrice">'+money(p.priceEGP)+'</strong><p>المعالج: '+safe(p.chipset||'غير متاح')+'</p><p>الشاشة: '+safe(p.display||'غير متاحة')+'</p><p>البطارية: '+safe(p.battery||'غير متاحة')+'</p></a><div class="phoneActions"><button onclick="selectPhoneForCompare('+i+')">قارن</button><button onclick="location.href=\''+url+'\'">صفحة الهاتف</button></div></article>';
+ }).join('')||'<p>لا توجد نتائج.</p>';
 }
 function selectPhoneForCompare(i){const s=[0,1,2].map(n=>document.getElementById('comparePhone'+n));const target=s.find(x=>x&&!x.value)||s[0];if(target){target.value=String(i);renderCompareTable()}document.getElementById('compareWorkbench').scrollIntoView({behavior:'smooth'});}
 function renderCompareSelectors(){const root=document.getElementById('compareSelectors');if(!root)return;root.innerHTML='';for(let i=0;i<3;i++){const label=document.createElement('label');label.textContent='الهاتف '+(i+1);const sel=document.createElement('select');sel.id='comparePhone'+i;sel.innerHTML='<option value="">اختر هاتفاً</option>'+phoneCatalog.map((p,j)=>'<option value="'+j+'">'+p.name+'</option>').join('');sel.onchange=renderCompareTable;label.appendChild(sel);root.appendChild(label)}}
