@@ -165,5 +165,8 @@ $("#catalogSearch")?.addEventListener("input",e=>renderPhoneCatalog(e.target.val
 $("#searchInput")?.addEventListener("input",e=>runCatalogSearch(e.target.value));
 $("#searchInput")?.addEventListener("keydown",e=>{if(e.key==="Enter"){const a=$("#searchResults a");if(a)location.href=a.href}});
 loadPhoneCatalog();
+
+const applyLanguageBeforeCardFix=applySiteLanguage;
+applySiteLanguage=function(){applyLanguageBeforeCardFix();$("#phoneCatalogGrid")?.querySelectorAll(".phoneCardV2").forEach(card=>{const fav=card.querySelector("[data-fav-index]"),detail=card.querySelector("[data-details-index]"),compare=card.querySelector("[data-compare-index]");if(fav){fav.textContent=fav.textContent==="♥"?"♥":"♡";fav.setAttribute("aria-label",english?"Favorite":"المفضلة")}if(detail)detail.textContent=english?"Open page":"صفحة الهاتف";if(compare)compare.textContent=english?"Compare":"قارن"})};
 </script>
 </body></html>
