@@ -36,7 +36,7 @@
 <script>
 const $=s=>document.querySelector(s);
 const params=new URLSearchParams(location.search);
-const requested=params.get("id")||"";
+const requested=(params.get("model")||params.get("id")||"").trim();
 let catalog=[],phone=null,english=false;
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const slug=s=>String(s||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
@@ -85,7 +85,7 @@ function renderRating(){const key="jorevews-rating-"+(phone?.slug||"");let v=Num
 function goCompare(){location.href="index.html?compare="+encodeURIComponent(phone.slug)+"#compareWorkbench"}
 async function sharePage(){const data={title:phone.name+" | JORevews",text:(english?"Phone specifications and Egypt price: ":"مواصفات وسعر ")+phone.name,url:location.href};try{if(navigator.share)await navigator.share(data);else{await navigator.clipboard.writeText(location.href);alert(english?"Link copied":"تم نسخ رابط الصفحة")}}catch(e){}}
 $("#themeBtn").onclick=toggleTheme;$("#langBtn").onclick=()=>{english=!english;$("#langBtn").textContent=english?"ع":"EN";$("#backLabel").textContent=english?"Back to catalogue":"العودة للمكتبة";render()};
-async function init(){applyTheme();try{const r=await fetch("./data/phones.json?v=20261223-2",{cache:"no-store"});if(!r.ok)throw new Error("data");catalog=await r.json();phone=catalog.find(p=>String(p.slug||slug(p.name)).toLowerCase()===requested.toLowerCase());if(!phone){const decoded=decodeURIComponent(requested);phone=catalog.find(p=>p.name===decoded)}render()}catch(e){$("#pageRoot").innerHTML='<div class="pageError">تعذر تحميل قاعدة بيانات الهواتف. <a href="index.html">العودة للرئيسية</a></div>'}}
+async function init(){applyTheme();try{const r=await fetch("./data/phones.json?rev=1593ee5ef8f93e3208dab442ac2af7af12b7caaf",{cache:"reload"});if(!r.ok)throw new Error("data");catalog=await r.json();phone=catalog.find(p=>String(p.slug||slug(p.name)).toLowerCase()===requested.toLowerCase());if(!phone){const decoded=decodeURIComponent(requested);phone=catalog.find(p=>p.name===decoded)}render()}catch(e){$("#pageRoot").innerHTML='<div class="pageError">تعذر تحميل قاعدة بيانات الهواتف. <a href="index.html">العودة للرئيسية</a></div>'}}
 init();
 </script>
 </body></html>
