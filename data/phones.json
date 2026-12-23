@@ -56,7 +56,8 @@
     "charging": "45W",
     "network": "4G",
     "priceChecked": "2026-12-23",
-    "priceSource": "Pricenzo"
+    "priceSource": "Pricenzo",
+    "image": "https://api.priceinkenya.com/media/143747/conversions/Infinix-Hot-60i-original.webp"
   },
   {
     "name": "Samsung Galaxy A17 5G",
@@ -70,7 +71,8 @@
     "charging": "25W",
     "network": "5G",
     "priceChecked": "2026-12-23",
-    "priceSource": "Pricenzo"
+    "priceSource": "Pricenzo",
+    "image": "https://www.mobile.com.bd/uploads/products/69ef139898b54_1777275800.webp"
   },
   {
     "name": "Samsung Galaxy A27 5G",
@@ -99,7 +101,8 @@
     "charging": "غير متاح",
     "network": "حسب النسخة",
     "priceChecked": "2026-12-23",
-    "priceSource": "Pricenzo"
+    "priceSource": "Pricenzo",
+    "image": "https://cdn.beebom.com/mobile/infinix-note-60-front-back-2.png"
   },
   {
     "name": "Xiaomi Redmi Note 15 5G",
@@ -128,7 +131,8 @@
     "charging": "25W",
     "network": "5G",
     "priceChecked": "2026-12-23",
-    "priceSource": "Pricenzo"
+    "priceSource": "Pricenzo",
+    "image": "https://cdn5.coppel.com/mkp/74625594-1.jpg"
   },
   {
     "name": "HONOR 600 Lite",
